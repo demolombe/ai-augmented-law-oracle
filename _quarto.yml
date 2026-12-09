@@ -13,7 +13,7 @@ project:
 website:
   title: "AI-augmented law oracle: a model translates, a program decides"
   site-url: "https://tewf.github.io/ai-augmented-law-oracle/"
-  repo-url: "https://github.com/Tewf/ai-augmented-law-oracle"
+  repo-url: "https://github.com/demolombe/ai-augmented-law-oracle"
   repo-branch: master
   repo-actions: [source, issue]
   page-navigation: true

@@ -1,7 +1,7 @@
 # Baseline runs
 
 B2 run as it is, before any code of our own, on a local model, so later work is compared with numbers measured here.
-The baseline is named in law-oracle's [review](https://github.com/Tewf/law-oracle/blob/c07cb0c92a16ed70f4961db9322e7a5afabb4848/evidence/statutes-as-code/baseline.md).
+The baseline is named in law-oracle's [review](https://github.com/demolombe/law-oracle/blob/c07cb0c92a16ed70f4961db9322e7a5afabb4848/evidence/statutes-as-code/baseline.md).
 
 ## B2: DeonticBench's smoke split, 2026-11-12
 
