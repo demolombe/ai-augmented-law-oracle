@@ -85,4 +85,6 @@ and its [bibliography](https://github.com/demolombe/law-oracle/blob/c07cb0c92a16
 
 ## Licence
 
-Code under the [Apache License 2.0](LICENSE); prose under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+Code under the [GNU AGPL 3.0 or later](LICENSE) since [decision 0002](decisions/0002-one-licence-for-the-code-agpl.md): whoever offers a
+modified version as a network service must offer its source. Versions published before that decision stay
+available under the [Apache License 2.0](LICENSES/Apache-2.0.txt). Prose under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).

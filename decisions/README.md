@@ -7,3 +7,4 @@ A pin move is a line in [CHANGELOG.md](../CHANGELOG.md), not a record.
 | Record | Decision |
 |---|---|
 | [0001](0001-accept-an-encoding-only-at-zero-disagreement.md) | accept a model's encoding only at zero disagreement with a reference |
+| [0002](0002-one-licence-for-the-code-agpl.md) | one licence for the code, AGPL-3.0-or-later, from this record on |
